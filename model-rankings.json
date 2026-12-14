@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T12:48:26Z",
+  "updatedAt": "2026-12-14T18:40:35Z",
   "version": 1,
   "sources": [
-    "LMArena leaderboard-dataset (huggingface.co/datasets/lmarena-ai/leaderboard-dataset), boards text/coding/vision/agent/text_to_image/image_edit, snapshots 2026-11-22, 2026-11-25, 2026-11-29, 2026-12-04, each board min-max scaled to 0-100; speedScore not measured by source (0.0 = no data)"
+    "LMArena leaderboard-dataset (huggingface.co/datasets/lmarena-ai/leaderboard-dataset), boards text/coding/vision/agent/text_to_image/image_edit, snapshots 2026-11-22, 2026-11-25, 2026-12-08, 2026-12-12, each board min-max scaled to 0-100; speedScore not measured by source (0.0 = no data)"
   ],
   "models": [
     {
       "model": "Gemini 4 Argon",
       "overallScore": 98.4,
       "codingScore": 97.4,
-      "toolUseScore": 66.8,
+      "toolUseScore": 66.2,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -17,7 +17,7 @@
       "model": "Gemini 4 Neon",
       "overallScore": 97.7,
       "codingScore": 99.0,
-      "toolUseScore": 80.2,
+      "toolUseScore": 81.4,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -25,7 +25,7 @@
       "model": "Claude Opus 5.5",
       "overallScore": 96.5,
       "codingScore": 97.7,
-      "toolUseScore": 85.8,
+      "toolUseScore": 88.5,
       "visionScore": 99.0,
       "speedScore": 0.0
     },
@@ -33,7 +33,7 @@
       "model": "Claude Fable 5.1",
       "overallScore": 96.2,
       "codingScore": 96.0,
-      "toolUseScore": 73.5,
+      "toolUseScore": 74.7,
       "visionScore": 99.0,
       "speedScore": 0.0
     },
@@ -41,7 +41,7 @@
       "model": "Claude Opus 5",
       "overallScore": 95.4,
       "codingScore": 96.4,
-      "toolUseScore": 58.3,
+      "toolUseScore": 61.2,
       "visionScore": 98.3,
       "speedScore": 0.0
     },
@@ -49,7 +49,7 @@
       "model": "Muse Wonder",
       "overallScore": 95.0,
       "codingScore": 95.4,
-      "toolUseScore": 46.0,
+      "toolUseScore": 48.0,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -57,7 +57,7 @@
       "model": "Gemini 4 Hydrogen",
       "overallScore": 94.8,
       "codingScore": 94.2,
-      "toolUseScore": 71.8,
+      "toolUseScore": 72.7,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -73,7 +73,7 @@
       "model": "Gemini 3.8 Flash",
       "overallScore": 94.6,
       "codingScore": 93.9,
-      "toolUseScore": 48.7,
+      "toolUseScore": 49.2,
       "visionScore": 98.0,
       "speedScore": 0.0
     },
@@ -81,7 +81,7 @@
       "model": "Muse Spark 1.3",
       "overallScore": 93.5,
       "codingScore": 93.9,
-      "toolUseScore": 47.3,
+      "toolUseScore": 47.2,
       "visionScore": 96.0,
       "speedScore": 0.0
     },
@@ -89,7 +89,7 @@
       "model": "MiMo-V2.6-Pro",
       "overallScore": 93.5,
       "codingScore": 96.7,
-      "toolUseScore": 45.6,
+      "toolUseScore": 45.3,
       "visionScore": 88.3,
       "speedScore": 0.0
     },
@@ -97,7 +97,7 @@
       "model": "Claude Fable 5",
       "overallScore": 93.3,
       "codingScore": 94.9,
-      "toolUseScore": 58.2,
+      "toolUseScore": 57.4,
       "visionScore": 100.0,
       "speedScore": 0.0
     },
@@ -113,7 +113,7 @@
       "model": "Gemini 3.7 Flash",
       "overallScore": 92.9,
       "codingScore": 92.9,
-      "toolUseScore": 38.9,
+      "toolUseScore": 40.7,
       "visionScore": 97.7,
       "speedScore": 0.0
     },
@@ -121,7 +121,7 @@
       "model": "Qwen3.8-Max",
       "overallScore": 92.4,
       "codingScore": 93.1,
-      "toolUseScore": 43.5,
+      "toolUseScore": 43.7,
       "visionScore": 96.5,
       "speedScore": 0.0
     },
@@ -129,7 +129,7 @@
       "model": "Muse Spark 1.2",
       "overallScore": 92.2,
       "codingScore": 93.3,
-      "toolUseScore": 25.8,
+      "toolUseScore": 26.0,
       "visionScore": 95.8,
       "speedScore": 0.0
     },
@@ -145,7 +145,7 @@
       "model": "Gemini 3.1 Pro Preview",
       "overallScore": 91.7,
       "codingScore": 90.8,
-      "toolUseScore": 35.5,
+      "toolUseScore": 34.5,
       "visionScore": 94.3,
       "speedScore": 0.0
     },
@@ -169,7 +169,7 @@
       "model": "Muse Spark 1.1",
       "overallScore": 91.5,
       "codingScore": 92.6,
-      "toolUseScore": 25.6,
+      "toolUseScore": 26.3,
       "visionScore": 93.2,
       "speedScore": 0.0
     },
@@ -185,7 +185,7 @@
       "model": "Kimi K3",
       "overallScore": 90.9,
       "codingScore": 93.4,
-      "toolUseScore": 44.7,
+      "toolUseScore": 46.1,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -217,7 +217,7 @@
       "model": "GLM-5.3-Flash",
       "overallScore": 90.5,
       "codingScore": 93.9,
-      "toolUseScore": 36.9,
+      "toolUseScore": 37.8,
       "visionScore": 94.3,
       "speedScore": 0.0
     },
@@ -233,7 +233,7 @@
       "model": "GPT-5.5",
       "overallScore": 90.4,
       "codingScore": 92.1,
-      "toolUseScore": 44.6,
+      "toolUseScore": 0.0,
       "visionScore": 94.2,
       "speedScore": 0.0
     },
@@ -241,7 +241,7 @@
       "model": "GLM-5.2",
       "overallScore": 90.2,
       "codingScore": 91.4,
-      "toolUseScore": 43.3,
+      "toolUseScore": 42.8,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -249,7 +249,7 @@
       "model": "Claude Sonnet 5.5",
       "overallScore": 90.1,
       "codingScore": 92.8,
-      "toolUseScore": 74.9,
+      "toolUseScore": 74.4,
       "visionScore": 92.2,
       "speedScore": 0.0
     },
@@ -257,7 +257,7 @@
       "model": "GPT-5.4",
       "overallScore": 90.1,
       "codingScore": 92.4,
-      "toolUseScore": 43.1,
+      "toolUseScore": 0.0,
       "visionScore": 95.1,
       "speedScore": 0.0
     },
@@ -281,7 +281,7 @@
       "model": "MiMo-V2.5-Pro",
       "overallScore": 89.4,
       "codingScore": 92.9,
-      "toolUseScore": 23.5,
+      "toolUseScore": 23.1,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -313,7 +313,7 @@
       "model": "Kimi K3.1 Pro",
       "overallScore": 88.7,
       "codingScore": 91.4,
-      "toolUseScore": 52.9,
+      "toolUseScore": 54.2,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -337,7 +337,7 @@
       "model": "GPT-5.6 Sol",
       "overallScore": 88.5,
       "codingScore": 92.2,
-      "toolUseScore": 52.6,
+      "toolUseScore": 52.3,
       "visionScore": 91.4,
       "speedScore": 0.0
     },
@@ -353,7 +353,7 @@
       "model": "Qwen3.7-Plus",
       "overallScore": 88.0,
       "codingScore": 89.7,
-      "toolUseScore": 27.9,
+      "toolUseScore": 25.6,
       "visionScore": 90.5,
       "speedScore": 0.0
     },
@@ -361,7 +361,7 @@
       "model": "DeepSeek-V4-Pro",
       "overallScore": 87.6,
       "codingScore": 89.3,
-      "toolUseScore": 41.1,
+      "toolUseScore": 40.5,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -393,7 +393,7 @@
       "model": "MiMo-V2.6-Flash",
       "overallScore": 87.4,
       "codingScore": 92.3,
-      "toolUseScore": 42.1,
+      "toolUseScore": 41.8,
       "visionScore": 86.8,
       "speedScore": 0.0
     },
@@ -401,7 +401,7 @@
       "model": "GPT-5.6 Terra",
       "overallScore": 87.2,
       "codingScore": 91.1,
-      "toolUseScore": 39.4,
+      "toolUseScore": 39.8,
       "visionScore": 89.0,
       "speedScore": 0.0
     },
@@ -449,7 +449,7 @@
       "model": "GPT-6.1 Sol",
       "overallScore": 86.8,
       "codingScore": 91.7,
-      "toolUseScore": 67.9,
+      "toolUseScore": 67.7,
       "visionScore": 91.8,
       "speedScore": 0.0
     },
@@ -497,7 +497,7 @@
       "model": "Inkling",
       "overallScore": 86.5,
       "codingScore": 89.1,
-      "toolUseScore": 7.5,
+      "toolUseScore": 5.6,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -505,7 +505,7 @@
       "model": "Step 5 Preview",
       "overallScore": 86.5,
       "codingScore": 90.7,
-      "toolUseScore": 36.2,
+      "toolUseScore": 35.5,
       "visionScore": 88.1,
       "speedScore": 0.0
     },
@@ -537,7 +537,7 @@
       "model": "Claude Sonnet 5",
       "overallScore": 86.2,
       "codingScore": 90.9,
-      "toolUseScore": 47.3,
+      "toolUseScore": 47.5,
       "visionScore": 89.5,
       "speedScore": 0.0
     },
@@ -545,7 +545,7 @@
       "model": "GPT-6 Astra",
       "overallScore": 86.1,
       "codingScore": 92.2,
-      "toolUseScore": 75.0,
+      "toolUseScore": 71.8,
       "visionScore": 90.2,
       "speedScore": 0.0
     },
@@ -553,7 +553,7 @@
       "model": "Hy3",
       "overallScore": 86.0,
       "codingScore": 89.2,
-      "toolUseScore": 29.9,
+      "toolUseScore": 28.6,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -593,7 +593,7 @@
       "model": "Qwen3.8-27B",
       "overallScore": 85.7,
       "codingScore": 90.6,
-      "toolUseScore": 34.1,
+      "toolUseScore": 34.3,
       "visionScore": 89.9,
       "speedScore": 0.0
     },
@@ -665,7 +665,7 @@
       "model": "GPT-5.6 Luna",
       "overallScore": 84.7,
       "codingScore": 89.1,
-      "toolUseScore": 37.1,
+      "toolUseScore": 0.0,
       "visionScore": 86.4,
       "speedScore": 0.0
     },
@@ -681,7 +681,7 @@
       "model": "Grok 4.6",
       "overallScore": 84.6,
       "codingScore": 88.7,
-      "toolUseScore": 45.4,
+      "toolUseScore": 45.7,
       "visionScore": 88.1,
       "speedScore": 0.0
     },
@@ -721,7 +721,7 @@
       "model": "MiniMax-M3",
       "overallScore": 84.0,
       "codingScore": 89.0,
-      "toolUseScore": 24.2,
+      "toolUseScore": 22.6,
       "visionScore": 85.0,
       "speedScore": 0.0
     },
@@ -737,7 +737,7 @@
       "model": "GPT-6.1 Terra",
       "overallScore": 84.0,
       "codingScore": 90.6,
-      "toolUseScore": 66.9,
+      "toolUseScore": 67.8,
       "visionScore": 85.1,
       "speedScore": 0.0
     },
@@ -785,7 +785,7 @@
       "model": "Beam 1.0 501B A23B",
       "overallScore": 83.7,
       "codingScore": 89.9,
-      "toolUseScore": 27.8,
+      "toolUseScore": 26.8,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -809,7 +809,7 @@
       "model": "Mistral Medium 3.5",
       "overallScore": 83.3,
       "codingScore": 88.4,
-      "toolUseScore": 19.1,
+      "toolUseScore": 18.5,
       "visionScore": 79.8,
       "speedScore": 0.0
     },
@@ -929,7 +929,7 @@
       "model": "Inkling-Small",
       "overallScore": 82.3,
       "codingScore": 87.3,
-      "toolUseScore": 7.5,
+      "toolUseScore": 6.2,
       "visionScore": 82.6,
       "speedScore": 0.0
     },
@@ -937,7 +937,7 @@
       "model": "Mistral Large 4",
       "overallScore": 82.2,
       "codingScore": 88.3,
-      "toolUseScore": 31.3,
+      "toolUseScore": 31.0,
       "visionScore": 84.4,
       "speedScore": 0.0
     },
@@ -945,7 +945,7 @@
       "model": "GPT-6.2 Sol",
       "overallScore": 82.2,
       "codingScore": 87.1,
-      "toolUseScore": 64.0,
+      "toolUseScore": 56.5,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -953,7 +953,7 @@
       "model": "GPT-6.2 Astra",
       "overallScore": 82.2,
       "codingScore": 86.7,
-      "toolUseScore": 67.6,
+      "toolUseScore": 66.9,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -1017,7 +1017,7 @@
       "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
       "overallScore": 81.4,
       "codingScore": 85.2,
-      "toolUseScore": 12.5,
+      "toolUseScore": 11.3,
       "visionScore": 77.8,
       "speedScore": 0.0
     },
@@ -1073,7 +1073,7 @@
       "model": "Inkling 2 Small",
       "overallScore": 80.7,
       "codingScore": 87.8,
-      "toolUseScore": 46.0,
+      "toolUseScore": 45.1,
       "visionScore": 83.1,
       "speedScore": 0.0
     },
@@ -1113,7 +1113,7 @@
       "model": "Grok 4.7",
       "overallScore": 80.4,
       "codingScore": 84.2,
-      "toolUseScore": 47.9,
+      "toolUseScore": 48.8,
       "visionScore": 81.4,
       "speedScore": 0.0
     },
@@ -1121,7 +1121,7 @@
       "model": "GPT-6 Sol",
       "overallScore": 80.0,
       "codingScore": 86.8,
-      "toolUseScore": 57.7,
+      "toolUseScore": 58.9,
       "visionScore": 81.8,
       "speedScore": 0.0
     },
@@ -1129,7 +1129,7 @@
       "model": "Claude Haiku 5.5",
       "overallScore": 80.0,
       "codingScore": 87.4,
-      "toolUseScore": 45.7,
+      "toolUseScore": 44.7,
       "visionScore": 0.0,
       "speedScore": 0.0
     },
@@ -1185,7 +1185,7 @@
       "model": "GPT-6 Luna",
       "overallScore": 79.0,
       "codingScore": 85.3,
-      "toolUseScore": 45.3,
+      "toolUseScore": 44.5,
       "visionScore": 77.7,
       "speedScore": 0.0
     },
@@ -1489,7 +1489,7 @@
       "model": "Inkling 2 Mini",
       "overallScore": 72.3,
       "codingScore": 84.9,
-      "toolUseScore": 29.5,
+      "toolUseScore": 33.3,
       "visionScore": 71.9,
       "speedScore": 0.0
     },
@@ -2979,11 +2979,11 @@
       "model": "MAI-Image-2.6",
       "id": "mai-image-2.6",
       "provider": "harness",
-      "t2iScore": 90.3,
-      "editScore": 91.0,
-      "arenaRatingT2I": 1377.9,
-      "arenaRatingEdit": 1472.1,
-      "avgRating": 1425.0,
+      "t2iScore": 90.2,
+      "editScore": 91.4,
+      "arenaRatingT2I": 1377.0,
+      "arenaRatingEdit": 1473.6,
+      "avgRating": 1425.3,
       "availableInSideBySide": true,
       "isRecommended": true
     },
@@ -2991,10 +2991,10 @@
       "model": "Grok Imagine Image 2.0",
       "id": "grok-imagine-2.0",
       "provider": "harness",
-      "t2iScore": 78.9,
-      "editScore": 84.5,
-      "arenaRatingT2I": 1317.6,
-      "arenaRatingEdit": 1437.9,
+      "t2iScore": 79.0,
+      "editScore": 84.6,
+      "arenaRatingT2I": 1317.3,
+      "arenaRatingEdit": 1438.1,
       "avgRating": 1377.7,
       "availableInSideBySide": true
     },
@@ -3003,40 +3003,40 @@
       "id": "seedream-5.0-lite",
       "provider": "harness",
       "t2iScore": 75.0,
-      "editScore": 80.1,
-      "arenaRatingT2I": 1296.4,
-      "arenaRatingEdit": 1415.2,
-      "avgRating": 1355.8,
+      "editScore": 80.6,
+      "arenaRatingT2I": 1296.0,
+      "arenaRatingEdit": 1416.9,
+      "avgRating": 1356.4,
       "availableInSideBySide": true
     },
     {
       "model": "Muse Image",
       "id": "muse-image",
       "provider": "harness",
-      "t2iScore": 69.1,
+      "t2iScore": 69.2,
       "editScore": 77.3,
-      "arenaRatingT2I": 1265.2,
-      "arenaRatingEdit": 1400.3,
-      "avgRating": 1332.8,
+      "arenaRatingT2I": 1265.1,
+      "arenaRatingEdit": 1399.6,
+      "avgRating": 1332.3,
       "availableInSideBySide": true
     },
     {
       "model": "Qwen-Image-2.1",
       "id": "Qwen/Qwen-Image-2.1",
       "provider": "modelscope",
-      "t2iScore": 67.0,
-      "editScore": 70.2,
-      "arenaRatingT2I": 1253.7,
-      "arenaRatingEdit": 1363.0,
-      "avgRating": 1308.4,
+      "t2iScore": 67.1,
+      "editScore": 70.3,
+      "arenaRatingT2I": 1253.8,
+      "arenaRatingEdit": 1363.5,
+      "avgRating": 1308.6,
       "availableInSideBySide": true
     },
     {
       "model": "FLUX.1-schnell",
       "id": "black-forest-labs/flux-1-schnell",
       "provider": "openrouter",
-      "t2iScore": 49.5,
-      "editScore": 50.8,
+      "t2iScore": 49.6,
+      "editScore": 50.9,
       "arenaRatingT2I": 1160.9,
       "arenaRatingEdit": 1261.7,
       "avgRating": 1211.3,
